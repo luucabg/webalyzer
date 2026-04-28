@@ -1,0 +1,12 @@
+{
+  "name": "webalyzer-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that detects public web technologies from DOM, page globals, headers and network signals.",
+  "scripts": {
+    "icons": "powershell -ExecutionPolicy Bypass -File scripts/make-icons.ps1",
+    "validate": "node scripts/validate-extension.mjs",
+    "zip": "powershell -ExecutionPolicy Bypass -File scripts/package.ps1"
+  },
+  "devDependencies": {}
+}
